@@ -11,7 +11,7 @@
   try {
     const params = new URLSearchParams(window.location.search);
     const qTheme = params.get('theme');
-    const t = qTheme || localStorage.getItem('xlrenv_theme');
+    const t = qTheme || localStorage.getItem('enp3s8_theme') || localStorage.getItem('xlrenv_theme');
     if (t === 'bone' || t === 'void') savedTheme = t;
   } catch (_) {}
 
@@ -55,7 +55,7 @@
     XLR.state.theme = theme;
     document.documentElement.setAttribute('data-theme', theme);
     try {
-      localStorage.setItem('xlrenv_theme', theme);
+      localStorage.setItem('enp3s8_theme', theme);
     } catch (_) {}
 
     if (withFlash && !XLR.state.reducedMotion) {

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   INTERACTIVE DEVSECOPS TERMINAL (xlrenv@void:~$)
+   INTERACTIVE DEVSECOPS TERMINAL (enp3s8@void:~$)
    ========================================================================== */
 (function () {
   'use strict';
@@ -51,7 +51,7 @@
       const cmd = rawCmd.trim().toLowerCase();
       if (!cmd) return;
 
-      printLine('xlrenv@node:~$ ' + rawCmd.trim(), 'shell-line--cmd');
+      printLine('enp3s8@node:~$ ' + rawCmd.trim(), 'shell-line--cmd');
 
       if (cmd === 'help' || cmd === '?') {
         printLine(
@@ -59,9 +59,9 @@
           'shell-line--muted'
         );
       } else if (cmd === 'whoami') {
-        printLine('xlrenv');
+        printLine('enp3s8');
       } else if (cmd === 'id') {
-        printLine('uid=0(xlrenv) gid=0(xlrenv) groups=0(devsecops)');
+        printLine('uid=0(enp3s8) gid=0(enp3s8) groups=0(devsecops)');
       } else if (cmd === 'stack' || cmd === 'skills') {
         printLine('01 INFRA   :: k8s · terraform · linux · docker · nix');
         printLine('02 SECOPS  :: sast/dast · trivy · vault · cosign · opa');
@@ -70,11 +70,10 @@
       } else if (cmd === 'audit' || cmd === 'sec' || cmd === 'scan') {
         runAudit();
       } else if (cmd === 'links' || cmd === 'contact') {
-        printLine('tg      -> https://t.me/xlrenv');
+        printLine('tg      -> https://t.me/enp3s8');
         printLine('discord -> https://discord.gg/VN5H48YkRr');
-        printLine('github  -> https://github.com/xlrenv');
-        printLine('mail    -> xlrenv@proton.me');
-        printLine('channel -> https://t.me/bt0hub');
+        printLine('github  -> https://github.com/enp3s8');
+        printLine('mail    -> enp3s8@proton.me');
       } else if (cmd === 'invert' || cmd === 'theme' || cmd === 'bone' || cmd === 'void') {
         const next = XLR.toggleTheme();
         printLine('polarity switched -> ' + next.toUpperCase());
@@ -107,7 +106,7 @@
     });
 
     // Initial minimal boot greeting
-    printLine('XLRENV SECURE SHELL v2.4 — type "help" or select a directive below', 'shell-line--muted');
+    printLine('ENP3S8 SECURE SHELL v2.4 — type "help" or select a directive below', 'shell-line--muted');
   }
 
   XLR.initTerminal = initTerminal;
